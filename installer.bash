@@ -12,6 +12,7 @@ PROGRAMS=(
   "tshark" # Task 3P & 5.1P
   "tcpdump" # Task C1
   "aircrack-ng" # Task D2
+  "nfdump" # This will hopefully be used going forward as the nfdump package is deprecated
   # The next set of programs are installed with NFdump but will need
   # to be installed by the user if the repository wasn't cloned.
   # "bison" # Task 2.1 & D1
@@ -41,8 +42,8 @@ for PROGRAM in "${PROGRAMS[@]}"; do
 done
 
 # Install older nfdump version (Using clang-10 in our array would work if we wanted up to date)
-wget http://sourceforge.net/projects/nfdump/files/nsel/nfdump-1.5.8-NSEL/nfdump-1.5.8-NSEL.tar.gz/download
-tar xzf download
+wget http://sourceforge.net/projects/nfdump/files/nsel/nfdump-1.5.8-NSEL/nfdump-1.5.8-NSEL.tar.gz/nfdump-1.5.8-NSEL
+tar xzf nfdump-1.5.8-NSEL
 
 # Copy downloaded files (assuming they are in the current directory)
 if [ -d "SIT327 Task Resources" ]; then
