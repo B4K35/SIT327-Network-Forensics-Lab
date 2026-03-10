@@ -51,7 +51,7 @@ if [ -d "SIT327 Task Resources" ]; then
   cd "SIT327 Task Resources/"
   for file in *.zip; do
     filename="${file%.*}"
-    makdir -p "$filename"
+    mkdir -p "$filename"
     echo y | unzip -q "$file" -d "$filename"
   done
   cd ..
